@@ -1,0 +1,114 @@
+/* --- 1. GENERAL STYLES & TYPOGRAPHY --- */
+body {
+    font-family: 'Arial', sans-serif; /* Ganti dengan font yang lebih menarik jika perlu (e.g., Google Fonts) */
+    color: #333;
+    line-height: 1.6;
+    background-color: #ecf1f5ff; /* Latar belakang abu-abu muda */
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Georgia', serif; /* Font serif untuk judul agar terasa klasik/berbudaya */
+    color: #004d40; /* Warna hijau tua khas Indonesia */
+    font-weight: 700;
+}
+
+section {
+    padding: 60px 0;
+}
+
+/* --- 2. HEADER & NAVIGATION (NAVBAR) --- */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.3s;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #004d40 !important;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: #333 !important;
+    transition: color 0.3s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #ffc107 !important; /* Warna kuning emas */
+}
+
+/* --- 3. HERO SECTION (JUMBOTRON) --- */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('hero-budaya.jpg') no-repeat center center;
+    background-size: cover;
+    color: white;
+    padding: 150px 0; /* Menambah ruang vertikal */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.9);
+    margin-bottom: 0;
+}
+
+.hero-section h1 {
+    color: white; /* Judul Hero harus putih */
+    font-size: 3.5rem;
+}
+
+.hero-section .btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #333;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.hero-section .btn-warning:hover {
+    background-color: #e0a800;
+    border-color: #e0a800;
+}
+
+/* --- 4. FEATURE CARDS (WARISAN DUNIA) --- */
+.feature-card {
+    border: none;
+    background-color: white;
+    padding: 25px;
+    height: 100%;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.feature-card i {
+    font-size: 4rem; /* Memperbesar ikon */
+    margin-bottom: 15px;
+    color: #004d40; /* Menggunakan warna utama situs */
+}
+
+.feature-card .btn-outline-primary {
+    color: #004d40;
+    border-color: #004d40;
+}
+
+.feature-card .btn-outline-primary:hover {
+    background-color: #004d40;
+    color: white;
+}
+
+/* --- 5. SECTION SENI & PERTUNJUKAN --- */
+#seni {
+    background-color: #e6e6e6; /* Sedikit lebih gelap dari body */
+}
+
+/* --- 6. FOOTER --- */
+footer {
+    background-color: #1a1a1a; /* Sangat gelap */
+    color: #f1f1f1;
+    padding: 30px 0;
+}
+
+.social-links a {
+    color: #f1f1f1;
+    font-size: 1.5rem;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: #ffc107; /* Hover emas */
+}
